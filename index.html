@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech Solutions | Tecnologia de Precisão para sua Lavoura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-increase-font" aria-label="Aumentar texto">A+</button>
+        <button id="btn-decrease-font" aria-label="Diminuir texto">A-</button>
+        <button id="btn-toggle-contrast" aria-label="Alternar Alto Contraste"><i class="fa-solid to-contrast-icon fa-contrast"></i> Alto Contraste</button>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> <span>AgroTech</span>
+            </div>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#solucoes">Soluções</a>
+                <a href="#depoimentos">Resultados</a>
+                <a href="#faq">Perguntas Frequentes</a>
+            </nav>
+            <a href="#contato" class="btn btn-secondary">Falar com Consultor</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Tecnologia Agrícola de Ponta</span>
+                <h1>Transforme a produtividade da sua plantação com dados em tempo real</h1>
+                <p>Maximize seu rendimento por hectare e reduza o desperdício de insumos utilizando a plataforma de monitoramento inteligente mais completa do mercado brasileiro.</p>
+                <div class="hero-actions">
+                    <a href="#contato" class="btn btn-primary">Aumentar Minha Produtividade</a>
+                    <a href="#solucoes" class="btn btn-outline">Conhecer Soluções</a>
+                </div>
+            </div>
+            <div class="hero-image-placeholder">
+                <i class="fa-solid fa-chart-line-up"></i>
+                <div class="floating-card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <strong>-25% Desperdício</strong>
+                        <p>Uso eficiente de água</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucoes" class="solutions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Soluções Inteligentes para o Campo</h2>
+                <p>Tecnologia desenhada para resolver os gargalos reais do produtor rural, do plantio à colheita.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="card-icon"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+                    <h3>Monitoramento Climático</h3>
+                    <p>Previsões microclimáticas hiperlocais para antecipar geadas, secas ou excesso de chuvas direto no seu talhão.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <h3>Irrigação de Precisão</h3>
+                    <p>Sensores de umidade do solo que ativam sistemas automatizados apenas quando e onde a planta realmente necessita.</p>
+                </div>
+                <div class="solution-card">
+                    <div class="card-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                    <h3>Detecção Pragas por IA</h3>
+                    <p>Análise de imagens de drones e satélite para identificar focos de lagartas e doenças antes que se espalhem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quem Usa, Comprova o Resultado</h2>
+                <p>Produtores que transformaram suas fazendas em potências tecnológicas de alta rentabilidade.</p>
+            </div>
+            <div class="carousel-container">
+                <div id="carousel-track" class="carousel-track">
+                    </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" aria-label="Depoimento anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="carousel-next" aria-label="Próximo depoimento"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Perguntas Frequentes</h2>
+                <p>Tire suas dúvidas sobre a implementação da tecnologia na sua propriedade.</p>
+            </div>
+            <div id="faq-accordion" class="accordion-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="contato" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Pronto para liderar a nova era do agronegócio?</h2>
+                <p>Agende uma demonstração gratuita de 15 minutos com um de nossos engenheiros agrônomos e descubra o potencial oculto da sua terra.</p>
+                <div class="trust-indicators">
+                    <span><i class="fa-solid fa-shield-halved"></i> Garantia de Retorno</span>
+                    <span><i class="fa-solid fa-user-check"></i> +1.200 Fazendas Atendidas</span>
+                </div>
+            </div>
+            <div class="form-container">
+                <form id="lead-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Ex: João Silva">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" name="email" required placeholder="Ex: joao@fazenda.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="hectares">Tamanho da Propriedade (Hectares)</label>
+                        <input type="number" id="hectares" name="hectares" required placeholder="Ex: 500">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Solicitar Demonstração Gratuita</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 AgroTech Solutions. Todos os direitos reservados. Produtividade com sustentabilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
